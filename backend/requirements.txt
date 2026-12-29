@@ -1,0 +1,14 @@
+fastapi>=0.115
+uvicorn[standard]>=0.34
+pydantic>=2.10
+python-dotenv>=1.0
+pypdf>=5.3
+python-docx>=1.1
+openai>=1.66.0
+SQLAlchemy>=2.0
+alembic>=1.14
+psycopg[binary]>=3.2
+pgvector>=0.3
+tzdata>=2025.2
+pytest>=8.3
+python-multipart
